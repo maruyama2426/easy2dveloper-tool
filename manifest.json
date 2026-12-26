@@ -2,16 +2,13 @@
   "manifest_version": 3,
   "name": "簡単デベロッパーツール",
   "version": "1.0",
-  "background": {
-    "service_worker": "background.js"
-  },
   "content_scripts": [
     {
       "matches": [
         "<all_urls>"
       ],
       "js": [
-        "content/content.js"
+        "content/main.js"
       ],
       "run_at": "document_start"
     }
@@ -25,6 +22,6 @@
     "<all_urls>"
   ],
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup/popup.html"
   }
 }
